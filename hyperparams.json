@@ -1,0 +1,17 @@
+{
+  "dataset": "AirPassengers (jbrownlee Github)",
+  "encoder_len": 24,
+  "decoder_len": 12,
+  "grid_lr": [
+    0.001,
+    0.0005
+  ],
+  "grid_batch": [
+    16,
+    32
+  ],
+  "epochs_defaults": 60,
+  "patience": 8,
+  "random_seed": 42,
+  "framework": "TensorFlow/Keras"
+}

@@ -1,0 +1,8 @@
+# Requirements for AirPassengers Forecasting Project
+
+numpy
+pandas
+matplotlib
+scikit-learn
+statsmodels
+tensorflow==2.12.0
